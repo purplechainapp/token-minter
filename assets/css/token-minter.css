@@ -1,0 +1,289 @@
+/* ---------- Layout & container ---------- */
+.token-minter {
+  --tm-bg: var(--wp--preset--color--base, #fff);
+  --tm-fg: var(--wp--preset--color--contrast, #1e1e1e);
+  --tm-muted: var(--wp--preset--color--contrast-3, #6b7280);
+  --tm-border: var(--wp--preset--color--contrast-3, #d1d5db);
+  --tm-border-strong: var(--wp--preset--color--contrast-2, #9ca3af);
+
+  --tm-ok-bg: #e7f7ee;
+  --tm-ok-bd: #2ecc71;
+  --tm-warn-bg: #fff6e5;
+  --tm-warn-bd: #f1c40f;
+  --tm-err-bg: #fdecea;
+  --tm-err-bd: #e74c3c;
+
+  max-width: 840px;
+  margin: 2rem auto;
+  color: var(--tm-fg);
+}
+
+.token-minter * {
+  box-sizing: border-box;
+}
+
+/* ---------- Rows & grid ---------- */
+.token-minter .tm-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.token-minter .tm-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Collapse to single column on small screens */
+@media (max-width: 640px) {
+  .token-minter .tm-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Labels & helpers ---------- */
+.token-minter label {
+  font-weight: normal; /* reverted (was 600) */
+  font-size: 0.95rem;
+  color: var(--tm-fg);
+}
+
+.token-minter .tm-muted {
+  color: var(--tm-muted);
+  font-size: 0.875rem;
+}
+
+/* ---------- Inputs ---------- */
+.token-minter .tm-input {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--tm-border);
+  border-radius: 6px;
+  background: var(--tm-bg);
+  color: var(--tm-fg);
+  transition: border-color 120ms ease, box-shadow 120ms ease,
+    background 120ms ease;
+  outline: none;
+}
+
+.token-minter .tm-input.narrow {
+  max-width: 140px;
+}
+
+.token-minter .tm-input:focus,
+.token-minter .tm-input:focus-visible {
+  border-color: var(--tm-border-strong);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15); /* soft blue ring */
+}
+
+/* Disabled state */
+.token-minter .tm-input:disabled {
+  background: rgba(127, 127, 127, 0.08);
+  color: var(--tm-muted);
+  cursor: not-allowed;
+}
+
+/* Remove spinners on number inputs (Chrome/Edge/Safari) */
+.token-minter input[type="number"]::-webkit-outer-spin-button,
+.token-minter input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.token-minter input[type="number"] {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+/* ---------- Switch rows (checkboxes + inline controls) ---------- */
+.token-minter .tm-switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
+
+.token-minter .tm-switch input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2563eb; /* modern browsers */
+}
+
+/* Stack style: place number input under the label (use .tm-stack in markup) */
+.token-minter .tm-switch.tm-stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+/* hidden by default */
+.token-minter .tm-switch.tm-stack .tm-input.narrow {
+  display: none;
+  max-width: 180px;
+  width: 100%;
+}
+
+/* reveal when checkbox toggles .show-input on the wrapper */
+.token-minter .tm-switch.tm-stack.show-input .tm-input.narrow {
+  display: block;
+}
+
+/* ---------- Actions row ---------- */
+.token-minter .tm-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Primary button (smaller) */
+.token-minter .tm-btn.button {
+  min-width: 160px;
+  padding: 0.45rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: normal;
+  display: inline-flex; /* align spinner & text neatly */
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.token-minter .tm-btn:disabled {
+  opacity: 0.85;
+  cursor: not-allowed;
+}
+
+/* Loading state: single, unified pattern */
+.token-minter .tm-btn.is-loading {
+  position: relative;
+  pointer-events: none;
+}
+
+.token-minter .tm-btn.is-loading::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: tmspin 0.6s linear infinite;
+}
+
+@keyframes tmspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Fee hint */
+.token-minter .tm-fee {
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+/* Supported networks line */
+.token-minter .tm-supported {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--tm-muted);
+}
+
+/* ---------- Status banners ---------- */
+.token-minter .tm-status {
+  margin-top: 1rem;
+  padding: 0.75rem 0.875rem;
+  border-radius: 6px;
+  line-height: 1.35;
+  border: 1px solid transparent;
+  word-break: break-word;
+}
+
+.token-minter .tm-ok {
+  background: var(--tm-ok-bg);
+  border-color: var(--tm-ok-bd);
+}
+.token-minter .tm-warn {
+  background: var(--tm-warn-bg);
+  border-color: var(--tm-warn-bd);
+}
+.token-minter .tm-error {
+  background: var(--tm-err-bg);
+  border-color: var(--tm-err-bd);
+}
+
+/* Links inside status (e.g., explorer link) */
+.token-minter .tm-status a {
+  text-decoration: none;
+  border-bottom: 1px dashed currentColor;
+}
+.token-minter .tm-status a:hover {
+  border-bottom-style: solid;
+}
+
+/* ---------- Accessibility & motion ---------- */
+.token-minter a,
+.token-minter button,
+.token-minter input,
+.token-minter label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .token-minter * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- RTL friendliness (inherits dir from container) ---------- */
+.token-minter[dir="rtl"] .tm-row,
+.token-minter[dir="rtl"] .tm-grid,
+.token-minter[dir="rtl"] .tm-switch,
+.token-minter[dir="rtl"] .tm-actions {
+  direction: rtl;
+}
+
+/* Mirror spinner ring for RTL focus (visual parity) */
+.token-minter[dir="rtl"] .tm-input:focus,
+.token-minter[dir="rtl"] .tm-input:focus-visible {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+/* Tighter alignment of checkbox + label text across themes */
+.token-minter .tm-switch > label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Align the fee hint with the button baseline when present */
+.token-minter .tm-actions .tm-fee {
+  align-self: center;
+}
+
+/* If your theme adds margins to buttons/spans, neutralize here */
+.token-minter .tm-actions > * {
+  margin: 0; /* rely on gap */
+}
+
+.tm-connected {
+  margin-top: 6px;
+  font-size: 13px;
+}
+.tm-connected.ok {
+  color: #16a34a;
+} /* green */
+.tm-connected.muted {
+  color: #6b7280;
+} /* gray */
+.tm-connected.warn {
+  color: #f59e0b;
+} /* amber (reserved) */

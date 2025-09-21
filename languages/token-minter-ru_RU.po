@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Token Minter 1.1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: admin
+msgid "Token Minter"
+msgstr "Генератор токенов"
+
+#: settings
+msgid "General"
+msgstr "Общие"
+
+#: settings
+msgid "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+msgstr "Включите нужные сети и установите комиссии сайта (оплачиваются на ваш кошелек для сбора комиссий)."
+
+#: settings
+msgid "Fee Collector Wallet (your EVM address)"
+msgstr "Кошелек для сбора комиссий (ваш EVM-адрес)"
+
+#: settings
+msgid "Show fee breakdown \"(vendor: x, site: x)\""
+msgstr "Показать детализацию комиссий «(поставщик: x, сайт: x)»"
+
+#: settings
+msgid "If unchecked, users will only see the total fee."
+msgstr "Если не отмечено, пользователи будут видеть только общую комиссию."
+
+#: settings
+msgid "Ingest API Key"
+msgstr "API-ключ для записи"
+
+#: settings
+msgid "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+msgstr "Этот ключ позволяет публичному фронтенду сохранять созданные токены в базу данных WordPress через REST. Храните его в секрете. При необходимости сгенерируйте заново, отключив/включив плагин."
+
+#: settings
+msgid "Networks & Your Fees"
+msgstr "Сети и ваши комиссии"
+
+#: settings
+msgid "Enable this network"
+msgstr "Включить эту сеть"
+
+#: settings
+msgid "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+msgstr "Установите комиссии в нативной монете. Оставьте 0, чтобы не взимать ничего. Поля отключены, если сеть не включена."
+
+#: settings
+msgid "Base Fee"
+msgstr "Базовая комиссия"
+
+#: settings
+msgid "Mintable Fee"
+msgstr "Комиссия за выпуск"
+
+#: settings
+msgid "Pausable Fee"
+msgstr "Комиссия за приостановку"
+
+#: settings
+msgid "Burnable Fee"
+msgstr "Комиссия за сжигание"
+
+#: settings
+msgid "% Burn Fee"
+msgstr "% комиссии за сжигание"
+
+#: settings
+msgid "% Dev Fee"
+msgstr "% комиссии разработчика"
+
+#: settings
+msgid "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+msgstr "Включите сеть, затем раскройте настройки, чтобы установить комиссии сайта (оплачиваются в ваш кошелек для сбора комиссий). «Базовая комиссия» применяется при каждом создании токена; другие поля применяются только при выборе соответствующих функций."
+
+#: menu
+msgid "Settings"
+msgstr "Настройки"
+
+#: settings
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+#: settings
+msgid "Shortcode:"
+msgstr "Шорткод:"
+
+#: settings
+msgid "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+msgstr "Это платный сервис, API-ключ не требуется, но с ваших пользователей будут взиматься комиссии, даже если вы их не устанавливаете. Подробнее: https://purplechain.app/fees"
+
+#: admin-table
+msgid "Recent Created Tokens"
+msgstr "Недавно созданные токены"
+
+#: admin-table
+msgid "No tokens have been created yet."
+msgstr "Токены еще не были созданы."
+
+#: admin-table
+msgid "Date"
+msgstr "Дата"
+
+#: admin-table
+msgid "Chain"
+msgstr "Сеть"
+
+#: admin-table
+msgid "Token"
+msgstr "Токен"
+
+#: admin-table
+msgid "Name"
+msgstr "Имя"
+
+#: admin-table i18n
+msgid "Symbol"
+msgstr "Символ"
+
+#: admin-table
+msgid "Creator"
+msgstr "Создатель"
+
+# ---- Frontend I18N ----
+#: i18n
+msgid "Connect Wallet"
+msgstr "Подключить кошелек"
+
+#: i18n
+msgid "Create Token"
+msgstr "Создать токен"
+
+#: i18n
+msgid "Create a token on %s"
+msgstr "Создать токен в %s"
+
+#: i18n
+msgid "Switch to a supported network"
+msgstr "Переключитесь на поддерживаемую сеть"
+
+#: i18n
+msgid "Token name and symbol are required before deployment."
+msgstr "Имя и символ токена обязательны перед развертыванием."
+
+#: i18n
+msgid "MetaMask not detected. Please install or enable it."
+msgstr "MetaMask не обнаружен. Пожалуйста, установите или включите его."
+
+#: i18n
+msgid "Wrong Network. Please switch to a supported network."
+msgstr "Неверная сеть. Переключитесь на поддерживаемую сеть."
+
+#: i18n
+msgid "Burn + Dev fee cannot exceed 10%."
+msgstr "Комиссия за сжигание + разработчика не может превышать 10%."
+
+#: i18n
+msgid "Configuration error. Check wallets in settings."
+msgstr "Ошибка конфигурации. Проверьте кошельки в настройках."
+
+#: i18n
+msgid "Transaction cancelled in wallet."
+msgstr "Транзакция отменена в кошельке."
+
+#: i18n
+msgid "Payment failed. Check balance and try again."
+msgstr "Платеж не выполнен. Проверьте баланс и повторите попытку."
+
+#: i18n
+msgid "Deployment failed. Please try again."
+msgstr "Развертывание не удалось. Повторите попытку."
+
+#: i18n
+msgid "Token deployed but could not be saved. Contact support."
+msgstr "Токен развернут, но не сохранен. Обратитесь в поддержку."
+
+#: i18n
+msgid "Token Successfully Deployed"
+msgstr "Токен успешно развернут"
+
+#: i18n
+msgid "Token Name"
+msgstr "Имя токена"
+
+#: i18n
+msgid "Supply"
+msgstr "Эмиссия"
+
+#: i18n
+msgid "Decimals"
+msgstr "Десятичные знаки"
+
+#: i18n
+msgid "Burnable"
+msgstr "Сжигаемый"
+
+#: i18n
+msgid "Mintable"
+msgstr "Выпускаемый"
+
+#: i18n
+msgid "Pausable"
+msgstr "Приостанавливаемый"
+
+#: i18n
+msgid "% Dev Wallet Fee"
+msgstr "% комиссии кошелька разработчика"
+
+#: i18n
+msgid "Processing..."
+msgstr "Обработка..."
+
+#: i18n
+msgid "FREE"
+msgstr "Бесплатно"
+
+#: i18n
+msgid "Supported networks:"
+msgstr "Поддерживаемые сети:"
+
+#: i18n
+msgid "No networks enabled in settings"
+msgstr "В настройках не включено ни одной сети"
+
+#: i18n
+msgid "Unsupported network"
+msgstr "Неподдерживаемая сеть"
+
+#: i18n
+msgid "Connected"
+msgstr "Подключено"
+
+#: i18n
+msgid "Wallet not connected"
+msgstr "Кошелек не подключен"
+
+# ---- Tooltips ----
+#: shortcode-tooltips
+msgid "Full name of your token (e.g. Bitcoin)."
+msgstr "Полное имя токена (например, Биткойн)."
+
+#: shortcode-tooltips
+msgid "Ticker or short symbol (e.g. BTC)."
+msgstr "Тикер или короткий символ (например, BTC)."
+
+#: shortcode-tooltips
+msgid "Initial total supply of tokens."
+msgstr "Начальная общая эмиссия токенов."
+
+#: shortcode-tooltips
+msgid "Number of decimal places (commonly 18)."
+msgstr "Количество десятичных знаков (обычно 18)."
+
+#: shortcode-tooltips
+msgid "Allow holders to destroy their tokens permanently."
+msgstr "Позволить держателям навсегда уничтожать свои токены."
+
+#: shortcode-tooltips
+msgid "Owner can mint new tokens after deployment."
+msgstr "Владелец может выпускать новые токены после развертывания."
+
+#: shortcode-tooltips
+msgid "Owner can pause all token transfers."
+msgstr "Владелец может приостановить все переводы токенов."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+msgstr "Брать небольшой процент с каждой транзакции и сжигать его (на основе Uniswap v2)."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+msgstr "Брать небольшой процент с каждой транзакции и переводить в кошелек разработчика (на основе Uniswap v2)."
+
+# ---- Errors ----
+#: errors
+msgid "Insufficient balance for fee + gas."
+msgstr "Недостаточный баланс для комиссии + газа."
+
+#: errors
+msgid "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+msgstr "Сеть не смогла смоделировать транзакцию. Убедитесь, что у вас достаточно монет для газа, и повторите попытку."
+
+#: errors
+msgid "Network error — check your connection / RPC and try again."
+msgstr "Ошибка сети — проверьте соединение / RPC и повторите попытку."
+
+#: errors
+msgid "Please retry — your wallet nonce was out of sync."
+msgstr "Повторите попытку — nonce вашего кошелька не синхронизирован."

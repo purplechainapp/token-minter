@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Token Minter 1.1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: admin
+msgid "Token Minter"
+msgstr "مولّد الرموز"
+
+#: settings
+msgid "General"
+msgstr "عام"
+
+#: settings
+msgid "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+msgstr "قم بتمكين الشبكات التي تريدها وحدد رسوم موقعك (تُدفع إلى محفظة جامع الرسوم الخاصة بك)."
+
+#: settings
+msgid "Fee Collector Wallet (your EVM address)"
+msgstr "محفظة جامع الرسوم (عنوان EVM الخاص بك)"
+
+#: settings
+msgid "Show fee breakdown \"(vendor: x, site: x)\""
+msgstr "إظهار تفاصيل الرسوم \"(المزود: x، الموقع: x)\""
+
+#: settings
+msgid "If unchecked, users will only see the total fee."
+msgstr "إذا لم يتم تحديدها، سيرى المستخدمون الرسوم الإجمالية فقط."
+
+#: settings
+msgid "Ingest API Key"
+msgstr "مفتاح API للإدخال"
+
+#: settings
+msgid "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+msgstr "يخوّل هذا المفتاح الواجهة العامة لحفظ الرموز المُنشأة في قاعدة بيانات ووردبريس عبر نقطة REST الخاصة بالمكوّن الإضافي. احتفظ به سريًا. أعد توليده عن طريق تعطيل/تفعيل المكوّن إذا لزم الأمر."
+
+#: settings
+msgid "Networks & Your Fees"
+msgstr "الشبكات ورسومك"
+
+#: settings
+msgid "Enable this network"
+msgstr "تفعيل هذه الشبكة"
+
+#: settings
+msgid "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+msgstr "حدد الرسوم بالعملة الأصلية. اتركها 0 لعدم فرض أي رسوم. يتم تعطيل الإدخالات عند عدم تمكين الشبكة."
+
+#: settings
+msgid "Base Fee"
+msgstr "الرسوم الأساسية"
+
+#: settings
+msgid "Mintable Fee"
+msgstr "رسوم إمكانية الإصدار"
+
+#: settings
+msgid "Pausable Fee"
+msgstr "رسوم إمكانية الإيقاف"
+
+#: settings
+msgid "Burnable Fee"
+msgstr "رسوم إمكانية الحرق"
+
+#: settings
+msgid "% Burn Fee"
+msgstr "% رسوم الحرق"
+
+#: settings
+msgid "% Dev Fee"
+msgstr "% رسوم المطور"
+
+#: settings
+msgid "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+msgstr "قم بتمكين شبكة، ثم قم بتوسيع الإعدادات لتعيين رسوم موقعك (تُدفع إلى محفظة جامع الرسوم الخاصة بك). تنطبق “الرسوم الأساسية” على كل عملية إنشاء توكن؛ بينما تنطبق الحقول الأخرى فقط عند تحديد الميزات المقابلة."
+
+#: menu
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: settings
+msgid "Save Settings"
+msgstr "حفظ الإعدادات"
+
+#: settings
+msgid "Shortcode:"
+msgstr "الرمز القصير:"
+
+#: settings
+msgid "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+msgstr "هذه خدمة مدفوعة، لا حاجة لمفتاح API لكن سيتم تحصيل رسوم من المستخدمين حتى لو لم تفرض أنت أي رسوم. تحقق من: https://purplechain.app/fees"
+
+#: admin-table
+msgid "Recent Created Tokens"
+msgstr "الرموز التي تم إنشاؤها مؤخرًا"
+
+#: admin-table
+msgid "No tokens have been created yet."
+msgstr "لم يتم إنشاء أي رموز بعد."
+
+#: admin-table
+msgid "Date"
+msgstr "التاريخ"
+
+#: admin-table
+msgid "Chain"
+msgstr "السلسلة"
+
+#: admin-table
+msgid "Token"
+msgstr "الرمز"
+
+#: admin-table
+msgid "Name"
+msgstr "الاسم"
+
+#: admin-table i18n
+msgid "Symbol"
+msgstr "الرمز"
+
+#: admin-table
+msgid "Creator"
+msgstr "المنشئ"
+
+# ---- Frontend I18N ----
+#: i18n
+msgid "Connect Wallet"
+msgstr "اتصال بالمحفظة"
+
+#: i18n
+msgid "Create Token"
+msgstr "إنشاء رمز"
+
+#: i18n
+msgid "Create a token on %s"
+msgstr "إنشاء رمز على %s"
+
+#: i18n
+msgid "Switch to a supported network"
+msgstr "قم بالتبديل إلى شبكة مدعومة"
+
+#: i18n
+msgid "Token name and symbol are required before deployment."
+msgstr "اسم الرمز ورمزه مطلوبان قبل النشر."
+
+#: i18n
+msgid "MetaMask not detected. Please install or enable it."
+msgstr "لم يتم العثور على MetaMask. يرجى تثبيته أو تفعيله."
+
+#: i18n
+msgid "Wrong Network. Please switch to a supported network."
+msgstr "شبكة خاطئة. يرجى التبديل إلى شبكة مدعومة."
+
+#: i18n
+msgid "Burn + Dev fee cannot exceed 10%."
+msgstr "لا يمكن أن تتجاوز رسوم الحرق + المطور 10٪."
+
+#: i18n
+msgid "Configuration error. Check wallets in settings."
+msgstr "خطأ في التكوين. تحقق من المحافظ في الإعدادات."
+
+#: i18n
+msgid "Transaction cancelled in wallet."
+msgstr "تم إلغاء المعاملة في المحفظة."
+
+#: i18n
+msgid "Payment failed. Check balance and try again."
+msgstr "فشل الدفع. تحقق من الرصيد وحاول مرة أخرى."
+
+#: i18n
+msgid "Deployment failed. Please try again."
+msgstr "فشل النشر. يرجى المحاولة مرة أخرى."
+
+#: i18n
+msgid "Token deployed but could not be saved. Contact support."
+msgstr "تم نشر الرمز ولكن لم يتم حفظه. اتصل بالدعم."
+
+#: i18n
+msgid "Token Successfully Deployed"
+msgstr "تم نشر الرمز بنجاح"
+
+#: i18n
+msgid "Token Name"
+msgstr "اسم الرمز"
+
+#: i18n
+msgid "Supply"
+msgstr "الإمداد"
+
+#: i18n
+msgid "Decimals"
+msgstr "الخانات العشرية"
+
+#: i18n
+msgid "Burnable"
+msgstr "قابل للحرق"
+
+#: i18n
+msgid "Mintable"
+msgstr "قابل للإصدار"
+
+#: i18n
+msgid "Pausable"
+msgstr "قابل للإيقاف"
+
+#: i18n
+msgid "% Dev Wallet Fee"
+msgstr "% رسوم محفظة المطور"
+
+#: i18n
+msgid "Processing..."
+msgstr "جارٍ المعالجة..."
+
+#: i18n
+msgid "FREE"
+msgstr "مجانًا"
+
+#: i18n
+msgid "Supported networks:"
+msgstr "الشبكات المدعومة:"
+
+#: i18n
+msgid "No networks enabled in settings"
+msgstr "لم يتم تمكين أي شبكات في الإعدادات"
+
+#: i18n
+msgid "Unsupported network"
+msgstr "شبكة غير مدعومة"
+
+#: i18n
+msgid "Connected"
+msgstr "متصل"
+
+#: i18n
+msgid "Wallet not connected"
+msgstr "المحفظة غير متصلة"
+
+# ---- Tooltips ----
+#: shortcode-tooltips
+msgid "Full name of your token (e.g. Bitcoin)."
+msgstr "الاسم الكامل لرمزك (مثال: بيتكوين)."
+
+#: shortcode-tooltips
+msgid "Ticker or short symbol (e.g. BTC)."
+msgstr "الرمز المختصر أو الاختصار (مثال: BTC)."
+
+#: shortcode-tooltips
+msgid "Initial total supply of tokens."
+msgstr "إجمالي الإمداد الأولي للرموز."
+
+#: shortcode-tooltips
+msgid "Number of decimal places (commonly 18)."
+msgstr "عدد الخانات العشرية (عادة 18)."
+
+#: shortcode-tooltips
+msgid "Allow holders to destroy their tokens permanently."
+msgstr "السماح للمستخدمين بحرق رموزهم بشكل دائم."
+
+#: shortcode-tooltips
+msgid "Owner can mint new tokens after deployment."
+msgstr "يمكن للمالك إصدار رموز جديدة بعد النشر."
+
+#: shortcode-tooltips
+msgid "Owner can pause all token transfers."
+msgstr "يمكن للمالك إيقاف جميع تحويلات الرموز."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+msgstr "أخذ نسبة صغيرة من كل تحويل وحرقها (مبني على Uniswap v2)."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+msgstr "أخذ نسبة صغيرة من كل تحويل لمحفظة المطور (مبني على Uniswap v2)."
+
+# ---- Errors ----
+#: errors
+msgid "Insufficient balance for fee + gas."
+msgstr "الرصيد غير كافٍ للرسوم + الغاز."
+
+#: errors
+msgid "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+msgstr "لم يتمكن الشبكة من محاكاة هذه المعاملة. تأكد من أن لديك عملة أصلية كافية للغاز وحاول مرة أخرى."
+
+#: errors
+msgid "Network error — check your connection / RPC and try again."
+msgstr "خطأ في الشبكة — تحقق من الاتصال / RPC وحاول مرة أخرى."
+
+#: errors
+msgid "Please retry — your wallet nonce was out of sync."
+msgstr "أعد المحاولة — nonce محفظتك غير متزامن."

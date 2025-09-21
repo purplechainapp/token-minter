@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Token Minter 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-21 00:00+0000\n"
+"PO-Revision-Date: 2025-09-21 00:17+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+
+#: admin
+msgid "Token Minter"
+msgstr "Token Minter"
+
+#: settings
+msgid "General"
+msgstr "General"
+
+#: settings
+msgid "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+msgstr "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+
+#: settings
+msgid "Fee Collector Wallet (your EVM address)"
+msgstr "Fee Collector Wallet (your EVM address)"
+
+#: settings
+msgid "Show fee breakdown \"(vendor: x, site: x)\""
+msgstr "Show fee breakdown \"(vendor: x, site: x)\""
+
+#: settings
+msgid "If unchecked, users will only see the total fee."
+msgstr "If unchecked, users will only see the total fee."
+
+#: settings
+msgid "Ingest API Key"
+msgstr "Ingest API Key"
+
+#: settings
+msgid "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+msgstr "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+
+#: settings
+msgid "Networks & Your Fees"
+msgstr "Networks & Your Fees"
+
+#: settings
+msgid "Enable this network"
+msgstr "Enable this network"
+
+#: settings
+msgid "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+msgstr "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+
+#: settings
+msgid "Base Fee"
+msgstr "Base Fee"
+
+#: settings
+msgid "Mintable Fee"
+msgstr "Mintable Fee"
+
+#: settings
+msgid "Pausable Fee"
+msgstr "Pausable Fee"
+
+#: settings
+msgid "Burnable Fee"
+msgstr "Burnable Fee"
+
+#: settings
+msgid "% Burn Fee"
+msgstr "% Burn Fee"
+
+#: settings
+msgid "% Dev Fee"
+msgstr "% Dev Fee"
+
+#: settings
+msgid "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+msgstr "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+
+#: menu
+msgid "Settings"
+msgstr "Settings"
+
+#: settings
+msgid "Save Settings"
+msgstr "Save Settings"
+
+#: settings
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: settings
+msgid "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+msgstr "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+
+#: admin-table
+msgid "Recent Created Tokens"
+msgstr "Recent Created Tokens"
+
+#: admin-table
+msgid "No tokens have been created yet."
+msgstr "No tokens have been created yet."
+
+#: admin-table
+msgid "Date"
+msgstr "Date"
+
+#: admin-table
+msgid "Chain"
+msgstr "Chain"
+
+#: admin-table
+msgid "Token"
+msgstr "Token"
+
+#: admin-table
+msgid "Name"
+msgstr "Name"
+
+#: admin-table
+msgid "Creator"
+msgstr "Creator"
+
+# ---- Frontend I18N (TOKEN_MINTER_I18N) ----
+#: i18n
+msgid "Connect Wallet"
+msgstr "Connect Wallet"
+
+#: i18n
+msgid "Create Token"
+msgstr "Create Token"
+
+#: i18n
+msgid "Create a token on %s"
+msgstr "Create a token on %s"
+
+#: i18n
+msgid "Switch to a supported network"
+msgstr "Switch to a supported network"
+
+#: i18n
+msgid "Token name and symbol are required before deployment."
+msgstr "Token name and symbol are required before deployment."
+
+#: i18n
+msgid "MetaMask not detected. Please install or enable it."
+msgstr "MetaMask not detected. Please install or enable it."
+
+#: i18n
+msgid "Wrong Network. Please switch to a supported network."
+msgstr "Wrong Network. Please switch to a supported network."
+
+#: i18n
+msgid "Burn + Dev fee cannot exceed 10%."
+msgstr "Burn + Dev fee cannot exceed 10%."
+
+#: i18n
+msgid "Configuration error. Check wallets in settings."
+msgstr "Configuration error. Check wallets in settings."
+
+#: i18n
+msgid "Transaction cancelled in wallet."
+msgstr "Transaction cancelled in wallet."
+
+#: i18n
+msgid "Payment failed. Check balance and try again."
+msgstr "Payment failed. Check balance and try again."
+
+#: i18n
+msgid "Deployment failed. Please try again."
+msgstr "Deployment failed. Please try again."
+
+#: i18n
+msgid "Token deployed but could not be saved. Contact support."
+msgstr "Token deployed but could not be saved. Contact support."
+
+#: i18n
+msgid "Token Successfully Deployed"
+msgstr "Token Successfully Deployed"
+
+#: i18n
+msgid "Token Name"
+msgstr "Token Name"
+
+#: i18n
+msgid "Symbol"
+msgstr "Symbol"
+
+#: i18n
+msgid "Supply"
+msgstr "Supply"
+
+#: i18n
+msgid "Decimals"
+msgstr "Decimals"
+
+#: i18n
+msgid "Burnable"
+msgstr "Burnable"
+
+#: i18n
+msgid "Mintable"
+msgstr "Mintable"
+
+#: i18n
+msgid "Pausable"
+msgstr "Pausable"
+
+#: i18n
+msgid "% Dev Wallet Fee"
+msgstr "% Dev Wallet Fee"
+
+#: i18n
+msgid "Processing..."
+msgstr "Processing..."
+
+#: i18n
+msgid "FREE"
+msgstr "FREE"
+
+#: i18n
+msgid "Supported networks:"
+msgstr "Supported networks:"
+
+#: i18n
+msgid "No networks enabled in settings"
+msgstr "No networks enabled in settings"
+
+#: i18n
+msgid "Unsupported network"
+msgstr "Unsupported network"
+
+#: i18n
+msgid "Connected"
+msgstr "Connected"
+
+#: i18n
+msgid "Wallet not connected"
+msgstr "Wallet not connected"
+
+# ---- Shortcode UI tooltips (titles) ----
+#: shortcode-tooltips
+msgid "Full name of your token (e.g. Bitcoin)."
+msgstr "Full name of your token (e.g. Bitcoin)."
+
+#: shortcode-tooltips
+msgid "Ticker or short symbol (e.g. BTC)."
+msgstr "Ticker or short symbol (e.g. BTC)."
+
+#: shortcode-tooltips
+msgid "Initial total supply of tokens."
+msgstr "Initial total supply of tokens."
+
+#: shortcode-tooltips
+msgid "Number of decimal places (commonly 18)."
+msgstr "Number of decimal places (commonly 18)."
+
+#: shortcode-tooltips
+msgid "Allow holders to destroy their tokens permanently."
+msgstr "Allow holders to destroy their tokens permanently."
+
+#: shortcode-tooltips
+msgid "Owner can mint new tokens after deployment."
+msgstr "Owner can mint new tokens after deployment."
+
+#: shortcode-tooltips
+msgid "Owner can pause all token transfers."
+msgstr "Owner can pause all token transfers."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+msgstr "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+msgstr "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+
+# ---- Optional friendly error copy (only used if exposed via PHP) ----
+#: errors
+msgid "Insufficient balance for fee + gas."
+msgstr "Insufficient balance for fee + gas."
+
+#: errors
+msgid "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+msgstr "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+
+#: errors
+msgid "Network error — check your connection / RPC and try again."
+msgstr "Network error — check your connection / RPC and try again."
+
+#: errors
+msgid "Please retry — your wallet nonce was out of sync."
+msgstr "Please retry — your wallet nonce was out of sync."

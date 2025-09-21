@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Token Minter 1.1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: admin
+msgid "Token Minter"
+msgstr "Token-Generator"
+
+#: settings
+msgid "General"
+msgstr "Allgemein"
+
+#: settings
+msgid "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+msgstr "Aktivieren Sie die gewünschten Netzwerke und legen Sie Ihre eigenen Gebühren fest (werden an Ihre Gebührensammler-Wallet gezahlt)."
+
+#: settings
+msgid "Fee Collector Wallet (your EVM address)"
+msgstr "Gebührensammler-Wallet (Ihre EVM-Adresse)"
+
+#: settings
+msgid "Show fee breakdown \"(vendor: x, site: x)\""
+msgstr "Gebührenaufschlüsselung anzeigen \"(Anbieter: x, Seite: x)\""
+
+#: settings
+msgid "If unchecked, users will only see the total fee."
+msgstr "Wenn nicht ausgewählt, sehen Benutzer nur die Gesamtgebühr."
+
+#: settings
+msgid "Ingest API Key"
+msgstr "Ingest-API-Schlüssel"
+
+#: settings
+msgid "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+msgstr "Dieser Schlüssel autorisiert das öffentliche Frontend, erstellte Token über den REST-Endpunkt des Plugins in Ihrer WordPress-Datenbank zu speichern. Halten Sie ihn geheim. Bei Bedarf neu generieren, indem Sie das Plugin deaktivieren/aktivieren."
+
+#: settings
+msgid "Base Fee"
+msgstr "Grundgebühr"
+
+#: settings
+msgid "Networks & Your Fees"
+msgstr "Netzwerke & Ihre Gebühren"
+
+#: settings
+msgid "Enable this network"
+msgstr "Dieses Netzwerk aktivieren"
+
+#: settings
+msgid "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+msgstr "Legen Sie die Gebühren in der nativen Coin fest. Lassen Sie 0, um nichts zu berechnen. Eingaben sind deaktiviert, wenn das Netzwerk nicht aktiviert ist."
+
+#: settings
+msgid "Mintable Fee"
+msgstr "Prägegebühr"
+
+#: settings
+msgid "Pausable Fee"
+msgstr "Pausengebühr"
+
+#: settings
+msgid "Burnable Fee"
+msgstr "Verbrennungsgebühr"
+
+#: settings
+msgid "% Burn Fee"
+msgstr "% Verbrennungsgebühr"
+
+#: settings
+msgid "% Dev Fee"
+msgstr "% Entwicklergebühr"
+
+#: settings
+msgid "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+msgstr "Aktivieren Sie ein Netzwerk und erweitern Sie dann die Einstellungen, um Ihre Seitengebühren festzulegen (werden an Ihre Gebührensammler-Wallet gezahlt). Die „Grundgebühr“ gilt für jede Token-Erstellung; andere Felder gelten nur, wenn die entsprechenden Funktionen ausgewählt sind."
+
+#: menu
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: settings
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: settings
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: settings
+msgid "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+msgstr "Dies ist ein kostenpflichtiger Dienst. Ein API-Schlüssel ist nicht erforderlich, aber Ihren Benutzern werden Gebühren berechnet, auch wenn Sie keine erheben. Siehe: https://purplechain.app/fees"
+
+#: admin-table
+msgid "Recent Created Tokens"
+msgstr "Kürzlich erstellte Token"
+
+#: admin-table
+msgid "No tokens have been created yet."
+msgstr "Es wurden noch keine Token erstellt."
+
+#: admin-table
+msgid "Date"
+msgstr "Datum"
+
+#: admin-table
+msgid "Chain"
+msgstr "Blockchain"
+
+#: admin-table
+msgid "Token"
+msgstr "Token"
+
+#: admin-table
+msgid "Name"
+msgstr "Name"
+
+#: admin-table i18n
+msgid "Symbol"
+msgstr "Symbol"
+
+#: admin-table
+msgid "Creator"
+msgstr "Ersteller"
+
+# ---- Frontend I18N ----
+#: i18n
+msgid "Connect Wallet"
+msgstr "Wallet verbinden"
+
+#: i18n
+msgid "Create Token"
+msgstr "Token erstellen"
+
+#: i18n
+msgid "Create a token on %s"
+msgstr "Erstellen Sie ein Token auf %s"
+
+#: i18n
+msgid "Switch to a supported network"
+msgstr "Wechseln Sie zu einem unterstützten Netzwerk"
+
+#: i18n
+msgid "Token name and symbol are required before deployment."
+msgstr "Token-Name und Symbol sind vor der Bereitstellung erforderlich."
+
+#: i18n
+msgid "MetaMask not detected. Please install or enable it."
+msgstr "MetaMask nicht erkannt. Bitte installieren oder aktivieren Sie es."
+
+#: i18n
+msgid "Wrong Network. Please switch to a supported network."
+msgstr "Falsches Netzwerk. Bitte wechseln Sie zu einem unterstützten Netzwerk."
+
+#: i18n
+msgid "Burn + Dev fee cannot exceed 10%."
+msgstr "Verbrennungs- + Entwicklergebühr darf 10 % nicht überschreiten."
+
+#: i18n
+msgid "Configuration error. Check wallets in settings."
+msgstr "Konfigurationsfehler. Überprüfen Sie die Wallets in den Einstellungen."
+
+#: i18n
+msgid "Transaction cancelled in wallet."
+msgstr "Transaktion in Wallet abgebrochen."
+
+#: i18n
+msgid "Payment failed. Check balance and try again."
+msgstr "Zahlung fehlgeschlagen. Überprüfen Sie den Kontostand und versuchen Sie es erneut."
+
+#: i18n
+msgid "Deployment failed. Please try again."
+msgstr "Bereitstellung fehlgeschlagen. Bitte erneut versuchen."
+
+#: i18n
+msgid "Token deployed but could not be saved. Contact support."
+msgstr "Token bereitgestellt, konnte aber nicht gespeichert werden. Kontaktieren Sie den Support."
+
+#: i18n
+msgid "Token Successfully Deployed"
+msgstr "Token erfolgreich bereitgestellt"
+
+#: i18n
+msgid "Token Name"
+msgstr "Token-Name"
+
+#: i18n
+msgid "Supply"
+msgstr "Angebot"
+
+#: i18n
+msgid "Decimals"
+msgstr "Dezimalstellen"
+
+#: i18n
+msgid "Burnable"
+msgstr "Verbrennbar"
+
+#: i18n
+msgid "Mintable"
+msgstr "Prägbar"
+
+#: i18n
+msgid "Pausable"
+msgstr "Pausierbar"
+
+#: i18n
+msgid "% Dev Wallet Fee"
+msgstr "% Entwickler-Wallet-Gebühr"
+
+#: i18n
+msgid "Processing..."
+msgstr "Wird verarbeitet..."
+
+#: i18n
+msgid "FREE"
+msgstr "KOSTENLOS"
+
+#: i18n
+msgid "Supported networks:"
+msgstr "Unterstützte Netzwerke:"
+
+#: i18n
+msgid "No networks enabled in settings"
+msgstr "Keine Netzwerke in den Einstellungen aktiviert"
+
+#: i18n
+msgid "Unsupported network"
+msgstr "Nicht unterstütztes Netzwerk"
+
+#: i18n
+msgid "Connected"
+msgstr "Verbunden"
+
+#: i18n
+msgid "Wallet not connected"
+msgstr "Wallet nicht verbunden"
+
+# ---- Tooltips ----
+#: shortcode-tooltips
+msgid "Full name of your token (e.g. Bitcoin)."
+msgstr "Vollständiger Name Ihres Tokens (z. B. Bitcoin)."
+
+#: shortcode-tooltips
+msgid "Ticker or short symbol (e.g. BTC)."
+msgstr "Ticker oder Kurzsymbol (z. B. BTC)."
+
+#: shortcode-tooltips
+msgid "Initial total supply of tokens."
+msgstr "Anfängliche Gesamtmenge an Token."
+
+#: shortcode-tooltips
+msgid "Number of decimal places (commonly 18)."
+msgstr "Anzahl der Dezimalstellen (üblicherweise 18)."
+
+#: shortcode-tooltips
+msgid "Allow holders to destroy their tokens permanently."
+msgstr "Inhabern erlauben, ihre Token dauerhaft zu vernichten."
+
+#: shortcode-tooltips
+msgid "Owner can mint new tokens after deployment."
+msgstr "Der Eigentümer kann nach der Bereitstellung neue Token prägen."
+
+#: shortcode-tooltips
+msgid "Owner can pause all token transfers."
+msgstr "Der Eigentümer kann alle Token-Transfers pausieren."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+msgstr "Einen kleinen Prozentsatz jeder Überweisung einbehalten und verbrennen (basiert auf Uniswap v2)."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+msgstr "Einen kleinen Prozentsatz jeder Überweisung an eine Entwickler-Wallet senden (basiert auf Uniswap v2)."
+
+# ---- Errors ----
+#: errors
+msgid "Insufficient balance for fee + gas."
+msgstr "Unzureichendes Guthaben für Gebühr + Gas."
+
+#: errors
+msgid "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+msgstr "Das Netzwerk konnte diese Transaktion nicht simulieren. Stellen Sie sicher, dass Sie genügend native Coins für Gas haben, und versuchen Sie es erneut."
+
+#: errors
+msgid "Network error — check your connection / RPC and try again."
+msgstr "Netzwerkfehler — überprüfen Sie Ihre Verbindung / RPC und versuchen Sie es erneut."
+
+#: errors
+msgid "Please retry — your wallet nonce was out of sync."
+msgstr "Bitte erneut versuchen — der Nonce Ihrer Wallet war nicht synchronisiert."

@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Token Minter 1.1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: admin
+msgid "Token Minter"
+msgstr "توکن‌مینتر"
+
+#: settings
+msgid "General"
+msgstr "عمومی"
+
+#: settings
+msgid "Enable the networks you want and set your own site fees (paid to your Fee Collector wallet)."
+msgstr "شبکه‌های مورد نظر را فعال کنید و کارمزدهای سایت خود را تعیین کنید (پرداخت به کیف پول جمع‌آوری کارمزد)."
+
+#: settings
+msgid "Fee Collector Wallet (your EVM address)"
+msgstr "کیف پول دریافت کارمزد (آدرس EVM شما)"
+
+#: settings
+msgid "Show fee breakdown \"(vendor: x, site: x)\""
+msgstr "نمایش جزئیات کارمزد «(فروشنده: x، سایت: x)»"
+
+#: settings
+msgid "If unchecked, users will only see the total fee."
+msgstr "اگر غیرفعال شود، کاربران فقط مجموع کارمزد را خواهند دید."
+
+#: settings
+msgid "Ingest API Key"
+msgstr "کلید API ورود"
+
+#: settings
+msgid "This key authorizes the public frontend to save created tokens into your WordPress database via the plugin REST endpoint. Keep it secret. Regenerate by deactivating/activating the plugin if needed."
+msgstr "این کلید به فرانت‌اند عمومی اجازه می‌دهد توکن‌های ایجاد شده را از طریق REST به پایگاه داده وردپرس ذخیره کند. آن را محرمانه نگه دارید. در صورت نیاز با غیرفعال/فعال کردن افزونه مجدداً تولید کنید."
+
+#: settings
+msgid "Networks & Your Fees"
+msgstr "شبکه‌ها و کارمزدهای شما"
+
+#: settings
+msgid "Enable this network"
+msgstr "فعال‌سازی این شبکه"
+
+#: settings
+msgid "Set fees in the native coin. Leave 0 to charge nothing. Inputs are disabled when the network is not enabled."
+msgstr "کارمزدها را با کوین بومی تعیین کنید. برای بدون کارمزد صفر بگذارید. وقتی شبکه غیرفعال است ورودی‌ها غیرفعال می‌شوند."
+
+#: settings
+msgid "Base Fee"
+msgstr "کارمزد پایه"
+
+#: settings
+msgid "Mintable Fee"
+msgstr "کارمزد قابلیت مینت"
+
+#: settings
+msgid "Pausable Fee"
+msgstr "کارمزد قابلیت توقف"
+
+#: settings
+msgid "Burnable Fee"
+msgstr "کارمزد قابلیت سوزاندن"
+
+#: settings
+msgid "% Burn Fee"
+msgstr "% کارمزد سوزاندن"
+
+#: settings
+msgid "% Dev Fee"
+msgstr "% کارمزد توسعه‌دهنده"
+
+#: settings
+msgid "Enable a network, then expand to set your site fees (paid to your Fee Collector wallet). “Base Fee” applies to every token creation; other fields apply only when the corresponding features are selected."
+msgstr "یک شبکه را فعال کنید، سپس تنظیمات را باز کنید تا کارمزدهای سایت خود را تعیین کنید (پرداخت‌شده به کیف پول دریافت‌کننده کارمزد شما). «کارمزد پایه» برای هر ایجاد توکن اعمال می‌شود؛ سایر فیلدها فقط هنگام انتخاب ویژگی‌های مربوطه اعمال می‌شوند."
+
+#: menu
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: settings
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+#: settings
+msgid "Shortcode:"
+msgstr "شورت‌کد:"
+
+#: settings
+msgid "This is a paid service, there is no need for API key but your users will be charged some fees even if you don't, check: https://purplechain.app/fees"
+msgstr "این یک سرویس پولی است. نیازی به کلید API نیست اما کاربران شما کارمزدی پرداخت خواهند کرد حتی اگر شما نگیرید. بررسی کنید: https://purplechain.app/fees"
+
+#: admin-table
+msgid "Recent Created Tokens"
+msgstr "توکن‌های تازه ایجاد شده"
+
+#: admin-table
+msgid "No tokens have been created yet."
+msgstr "هنوز هیچ توکنی ایجاد نشده است."
+
+#: admin-table
+msgid "Date"
+msgstr "تاریخ"
+
+#: admin-table
+msgid "Chain"
+msgstr "زنجیره"
+
+#: admin-table
+msgid "Token"
+msgstr "توکن"
+
+#: admin-table
+msgid "Name"
+msgstr "نام"
+
+#: admin-table i18n
+msgid "Symbol"
+msgstr "نماد"
+
+#: admin-table
+msgid "Creator"
+msgstr "ایجادکننده"
+
+# ---- Frontend I18N ----
+#: i18n
+msgid "Connect Wallet"
+msgstr "اتصال کیف پول"
+
+#: i18n
+msgid "Create Token"
+msgstr "ایجاد توکن"
+
+#: i18n
+msgid "Create a token on %s"
+msgstr "ایجاد توکن در %s"
+
+#: i18n
+msgid "Switch to a supported network"
+msgstr "به یک شبکه پشتیبانی شده سوئیچ کنید"
+
+#: i18n
+msgid "Token name and symbol are required before deployment."
+msgstr "نام و نماد توکن قبل از استقرار الزامی است."
+
+#: i18n
+msgid "MetaMask not detected. Please install or enable it."
+msgstr "متامسک یافت نشد. لطفاً نصب یا فعال کنید."
+
+#: i18n
+msgid "Wrong Network. Please switch to a supported network."
+msgstr "شبکه اشتباه. لطفاً به یک شبکه پشتیبانی‌شده بروید."
+
+#: i18n
+msgid "Burn + Dev fee cannot exceed 10%."
+msgstr "کارمزد سوزاندن + توسعه‌دهنده نمی‌تواند بیشتر از ۱۰٪ باشد."
+
+#: i18n
+msgid "Configuration error. Check wallets in settings."
+msgstr "خطای پیکربندی. کیف پول‌ها را در تنظیمات بررسی کنید."
+
+#: i18n
+msgid "Transaction cancelled in wallet."
+msgstr "تراکنش در کیف پول لغو شد."
+
+#: i18n
+msgid "Payment failed. Check balance and try again."
+msgstr "پرداخت ناموفق. موجودی خود را بررسی کرده و دوباره تلاش کنید."
+
+#: i18n
+msgid "Deployment failed. Please try again."
+msgstr "استقرار ناموفق بود. دوباره تلاش کنید."
+
+#: i18n
+msgid "Token deployed but could not be saved. Contact support."
+msgstr "توکن مستقر شد اما ذخیره نشد. با پشتیبانی تماس بگیرید."
+
+#: i18n
+msgid "Token Successfully Deployed"
+msgstr "توکن با موفقیت مستقر شد"
+
+#: i18n
+msgid "Token Name"
+msgstr "نام توکن"
+
+#: i18n
+msgid "Supply"
+msgstr "عرضه"
+
+#: i18n
+msgid "Decimals"
+msgstr "اعشار"
+
+#: i18n
+msgid "Burnable"
+msgstr "قابل سوزاندن"
+
+#: i18n
+msgid "Mintable"
+msgstr "قابل مینت"
+
+#: i18n
+msgid "Pausable"
+msgstr "قابل توقف"
+
+#: i18n
+msgid "% Dev Wallet Fee"
+msgstr "% کارمزد کیف پول توسعه‌دهنده"
+
+#: i18n
+msgid "Processing..."
+msgstr "در حال پردازش..."
+
+#: i18n
+msgid "FREE"
+msgstr "رایگان"
+
+#: i18n
+msgid "Supported networks:"
+msgstr "شبکه‌های پشتیبانی‌شده:"
+
+#: i18n
+msgid "No networks enabled in settings"
+msgstr "هیچ شبکه‌ای در تنظیمات فعال نشده است"
+
+#: i18n
+msgid "Unsupported network"
+msgstr "شبکه پشتیبانی‌نشده"
+
+#: i18n
+msgid "Connected"
+msgstr "متصل شد"
+
+#: i18n
+msgid "Wallet not connected"
+msgstr "کیف پول متصل نیست"
+
+# ---- Tooltips ----
+#: shortcode-tooltips
+msgid "Full name of your token (e.g. Bitcoin)."
+msgstr "نام کامل توکن شما (مثلاً بیت‌کوین)."
+
+#: shortcode-tooltips
+msgid "Ticker or short symbol (e.g. BTC)."
+msgstr "نماد یا تیکر کوتاه (مثلاً BTC)."
+
+#: shortcode-tooltips
+msgid "Initial total supply of tokens."
+msgstr "عرضه اولیه کل توکن‌ها."
+
+#: shortcode-tooltips
+msgid "Number of decimal places (commonly 18)."
+msgstr "تعداد اعشار (معمولاً ۱۸)."
+
+#: shortcode-tooltips
+msgid "Allow holders to destroy their tokens permanently."
+msgstr "به دارندگان اجازه دهید توکن‌های خود را برای همیشه بسوزانند."
+
+#: shortcode-tooltips
+msgid "Owner can mint new tokens after deployment."
+msgstr "مالک می‌تواند پس از استقرار توکن جدید مینت کند."
+
+#: shortcode-tooltips
+msgid "Owner can pause all token transfers."
+msgstr "مالک می‌تواند همه انتقال‌ها را متوقف کند."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer and burn it (Uniswap v2 based)."
+msgstr "درصد کمی از هر انتقال برداشته و سوزانده شود (مبتنی بر Uniswap v2)."
+
+#: shortcode-tooltips
+msgid "Take a small percentage of each transfer to a dev wallet (Uniswap v2 based)."
+msgstr "درصد کمی از هر انتقال به کیف پول توسعه‌دهنده منتقل شود (مبتنی بر Uniswap v2)."
+
+# ---- Errors ----
+#: errors
+msgid "Insufficient balance for fee + gas."
+msgstr "موجودی برای کارمزد + گس کافی نیست."
+
+#: errors
+msgid "The network could not simulate this transaction. Ensure you have enough native coin for gas and try again."
+msgstr "شبکه نتوانست این تراکنش را شبیه‌سازی کند. مطمئن شوید کوین بومی کافی برای گس دارید و دوباره تلاش کنید."
+
+#: errors
+msgid "Network error — check your connection / RPC and try again."
+msgstr "خطای شبکه — اتصال / RPC خود را بررسی کرده و دوباره تلاش کنید."
+
+#: errors
+msgid "Please retry — your wallet nonce was out of sync."
+msgstr "لطفاً دوباره تلاش کنید — نانس کیف پول شما همگام نبود."
